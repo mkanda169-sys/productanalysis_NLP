@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+vision-env/
+venv/
+.env
+
+# Mac files
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+data/Reviews.csv
